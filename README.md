@@ -1,59 +1,231 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🎓 TemuPendidikan – Platform Informasi Pendidikan dan Perpustakaan
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <img width="100%" alt="TemuPendidikan - Landing Page" src="screenshots/landingpage.png">
 </p>
 
-## About Laravel
+<p align="center">
+  <strong>Discover Education, Find Your Future.</strong>
+</p>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+TemuPendidikan adalah platform digital berbasis web yang dikembangkan untuk membantu masyarakat menemukan informasi pendidikan dan perpustakaan dengan lebih mudah, cepat, dan terstruktur.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Platform ini menyediakan direktori informasi lembaga pendidikan mulai dari **TK, SD, SMP, SMA, SMK, hingga Universitas**, serta informasi perpustakaan. Pengguna dapat mencari dan menjelajahi informasi berdasarkan jenjang pendidikan dan wilayah, melihat profil lembaga, fasilitas, informasi kontak, serta lokasi melalui peta digital.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Khusus untuk perguruan tinggi, TemuPendidikan juga menyediakan informasi program studi, jurusan, dan komunitas mahasiswa untuk membantu calon mahasiswa mengenal lingkungan pendidikan yang ingin dipilih.
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+## 📸 Website Preview
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Berikut adalah dokumentasi tampilan aplikasi TemuPendidikan.
 
-## Laravel Sponsors
+### 🏠 Landing Page
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+<p align="center">
+  <img src="screenshots/landingpage.png" width="100%" alt="Landing Page TemuPendidikan">
+</p>
 
-### Premium Partners
+### 📊 Dashboard Admin
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+<p align="center">
+  <img src="screenshots/dashboardadmin.png" width="100%" alt="Dashboard Admin TemuPendidikan">
+</p>
 
-## Contributing
+### 👤 Dashboard User
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+<p align="center">
+  <img src="screenshots/dashboarduser.png" width="100%" alt="Dashboard User TemuPendidikan">
+</p>
 
-## Code of Conduct
+### 👥 Data Pengguna Admin
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+<p align="center">
+  <img src="screenshots/datapenggunaadmin.png" width="100%" alt="Data Pengguna Admin TemuPendidikan">
+</p>
 
-## Security Vulnerabilities
+### 🏫 Direktori Sekolah
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+<p align="center">
+  <img src="screenshots/sekolah.png" width="100%" alt="Direktori Sekolah TemuPendidikan">
+</p>
 
-## License
+### 🎓 Direktori Perguruan Tinggi
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+<p align="center">
+  <img src="screenshots/perguruan%20tinggi.png" width="100%" alt="Direktori Perguruan Tinggi TemuPendidikan">
+</p>
+
+### 📚 Direktori Perpustakaan
+
+<p align="center">
+  <img src="screenshots/perpustakaan.png" width="100%" alt="Direktori Perpustakaan TemuPendidikan">
+</p>
+
+---
+
+## ✨ Features
+
+- 🏠 **Landing Page** – Menampilkan informasi dan pengenalan platform TemuPendidikan.
+- 🔍 **School Search** – Memudahkan pengguna mencari informasi sekolah berdasarkan kebutuhan.
+- 🏫 **School Directory** – Menyediakan direktori sekolah mulai dari TK, SD, SMP, SMA, hingga SMK.
+- 🎓 **University Directory** – Menyediakan informasi perguruan tinggi negeri maupun swasta.
+- 📚 **Library Directory** – Menyediakan informasi perpustakaan sekolah maupun perpustakaan umum.
+- 📍 **Location-Based Search** – Mendukung pencarian berdasarkan wilayah dan lokasi.
+- 🗺️ **Google Maps Integration** – Menampilkan informasi lokasi sekolah dan perpustakaan melalui peta digital.
+- 📋 **School Profile** – Menampilkan informasi profil, alamat, kontak, fasilitas, dan detail sekolah.
+- 🎓 **University Information** – Menyediakan informasi program studi, jurusan, dan komunitas mahasiswa.
+- 🏢 **Library Information** – Menampilkan informasi perpustakaan, lokasi, fasilitas, dan informasi pendukung.
+- ⚙️ **Admin Dashboard** – Menyediakan halaman pengelolaan informasi platform.
+- 🖼️ **Image Management** – Mendukung pengelolaan gambar atau dokumentasi lembaga pendidikan.
+- 🔐 **Authentication System** – Menyediakan sistem autentikasi untuk membatasi akses pengguna sesuai hak akses.
+
+---
+
+## 🛠️ Built With
+
+| Technology         | Description                           |
+| ------------------ | ------------------------------------- |
+| PHP                | Backend programming language          |
+| Laravel            | PHP web application framework         |
+| MySQL              | Relational database management system |
+| Blade              | Laravel templating engine             |
+| JavaScript         | Client-side functionality             |
+| HTML5              | Website structure                     |
+| CSS3               | Website styling                       |
+| Google Maps        | Digital map and location integration  |
+| Composer           | PHP dependency management             |
+| Node.js & NPM      | Frontend package management           |
+| Vite               | Frontend asset bundler                |
+| Laragon            | Local development environment         |
+| Visual Studio Code | Code editor                           |
+| Git & GitHub       | Version control and repository        |
+
+---
+
+## 📱 Main Menu
+
+1. **Beranda**
+   - Pengenalan platform TemuPendidikan.
+   - Informasi dan fitur utama platform.
+   - Navigasi menuju direktori pendidikan.
+
+2. **Sekolah**
+   - Taman Kanak-Kanak (TK).
+   - Sekolah Dasar (SD).
+   - Sekolah Menengah Pertama (SMP).
+   - Sekolah Menengah Atas (SMA).
+   - Sekolah Menengah Kejuruan (SMK).
+   - Pencarian dan filter sekolah berdasarkan wilayah.
+
+3. **Universitas**
+   - Direktori perguruan tinggi negeri dan swasta.
+   - Informasi profil universitas.
+   - Program studi.
+   - Jurusan.
+   - Komunitas mahasiswa seperti BEM dan organisasi lainnya.
+
+4. **Perpustakaan**
+   - Direktori perpustakaan.
+   - Informasi profil perpustakaan.
+   - Alamat dan lokasi.
+   - Fasilitas dan informasi pendukung.
+
+5. **Artikel**
+   - Informasi dan artikel seputar dunia pendidikan.
+
+6. **Tentang Kami**
+   - Informasi mengenai platform TemuPendidikan.
+
+7. **Admin Dashboard**
+   - Pengelolaan data sekolah.
+   - Pengelolaan informasi pendidikan.
+   - Pengelolaan data dan informasi platform.
+
+---
+
+## 🔎 Search & Location Features
+
+TemuPendidikan dirancang untuk memudahkan pengguna menemukan informasi pendidikan berdasarkan kebutuhan dan wilayah.
+
+Fitur pencarian meliputi:
+
+- Filter berdasarkan jenjang pendidikan.
+- Filter berdasarkan provinsi dan kota/kabupaten.
+- Filter berdasarkan kecamatan.
+- Pencarian informasi sekolah.
+- Pencarian informasi universitas.
+- Pencarian perpustakaan.
+- Informasi lokasi lembaga melalui peta digital.
+
+Dengan fitur tersebut, pengguna dapat menemukan informasi lembaga pendidikan secara lebih terarah tanpa harus mencari informasi dari berbagai sumber secara terpisah.
+
+---
+
+## 🎯 Project Purpose
+
+TemuPendidikan dikembangkan sebagai solusi digital untuk membantu masyarakat memperoleh informasi pendidikan dan perpustakaan secara lebih mudah dan terpusat.
+
+Tujuan utama pengembangan platform:
+
+- Mempermudah masyarakat menemukan informasi sekolah dan universitas.
+- Menyediakan direktori pendidikan dari berbagai jenjang.
+- Mempermudah pencarian lembaga berdasarkan wilayah.
+- Menyediakan informasi profil dan fasilitas lembaga pendidikan.
+- Membantu calon mahasiswa mengenal program studi dan jurusan universitas.
+- Mempermudah masyarakat menemukan informasi perpustakaan.
+- Menyediakan informasi lokasi lembaga melalui peta digital.
+- Mendukung digitalisasi penyebaran informasi pendidikan.
+
+---
+
+## 👨‍💻 Developer
+
+**Rizky Maulana Dzuhry**
+
+Mahasiswa Sistem Informasi yang memiliki ketertarikan dalam pengembangan aplikasi web dan teknologi informasi.
+
+GitHub: [@vandarrr](https://github.com/vandarrr)
+
+Repository: [TemuPendidikan](https://github.com/vandarrr/temupendidikan)
+
+Project: TemuPendidikan – Platform Informasi Pendidikan dan Perpustakaan
+
+---
+
+## 🌐 Project Website
+
+Kunjungi platform TemuPendidikan:
+
+[https://temupendidikan.id](https://temupendidikan.id)
+
+---
+
+## 🚀 Framework
+
+Aplikasi ini dikembangkan menggunakan [Laravel](https://laravel.com), framework PHP yang mendukung pengembangan aplikasi web modern dengan arsitektur Model-View-Controller (MVC).
+
+<p align="center">
+  <a href="https://laravel.com" target="_blank">
+    <img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="350" alt="Laravel Logo">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/laravel/framework/actions">
+    <img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status">
+  </a>
+  <a href="https://packagist.org/packages/laravel/framework">
+    <img src="https://img.shields.io/packagist/v/laravel/framework" alt="Laravel Version">
+  </a>
+  <a href="https://packagist.org/packages/laravel/framework">
+    <img src="https://img.shields.io/packagist/l/laravel/framework" alt="Laravel License">
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <strong>TemuPendidikan – Discover Education, Find Your Future.</strong><br>
+  Making Educational Information Easier to Discover.
+</p>
